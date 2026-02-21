@@ -1,0 +1,2 @@
+
+This code reconstructs handwritten text from recorded mouse velocity data. The velocity values, logged every 15 milliseconds, are converted into positional coordinates using numerical integration (cumulative summation). By multiplying velocity with the time interval and summing over time, the original movement path is recreated. The reconstructed coordinates are then plotted to visually reveal the handwritten ASCII string.
